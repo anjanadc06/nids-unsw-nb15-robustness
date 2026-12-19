@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# Dataset is not redistributed: download it from UNSW (see README)
+data/raw/*
+!data/raw/.gitkeep
+# Fresh experiment runs write here; results/ holds the snapshot used in the report
+outputs/
+*.joblib
