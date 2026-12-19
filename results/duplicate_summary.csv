@@ -1,0 +1,15 @@
+metric,value,percentage_train,percentage_test
+total_records_train,175341,100.0%,-
+total_records_test,82332,-,100.0%
+unique_feature_signatures_train,101040,57.62%,-
+unique_feature_signatures_test,53946,-,65.52%
+shared_unique_feature_signatures,1302,1.29%,2.41%
+train_rows_with_shared_feature_signature,10279,5.86%,-
+test_rows_with_shared_feature_signature,8541,-,10.37%
+naive_cartesian_pairwise_overlap_count,109106,-,-
+exact_identical_rows_train (features+cat+label),8421,4.80%,-
+exact_identical_rows_test (features+cat+label),4247,-,5.16%
+feature_signatures_with_conflicting_label,414,-,-
+dataset_rows_affected_by_label_conflict,1758,0.68%,0.68%
+feature_signatures_with_conflicting_attack_cat,2445,-,-
+dataset_rows_affected_by_cat_conflict,40400,15.68%,15.68%
